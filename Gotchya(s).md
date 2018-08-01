@@ -3,3 +3,7 @@
 * workaround; comment `use_frameworks!` in `ios/Podfile`
 * https://github.com/flutter/flutter/issues/14161
 * https://github.com/apptreesoftware/flutter_google_map_view/issues/82
+
+# Error 0xe8000022: The service is invalid. AMDeviceStartService(device, CFSTR("com.apple.debugserver"), &gdbfd, NULL) Could not install build/ios/iphoneos/Runner.app on ...
+* when first running on a device
+* fix; `open Runner.xcworkspace` and manually select a valid "Team"
