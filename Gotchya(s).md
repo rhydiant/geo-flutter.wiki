@@ -7,3 +7,7 @@
 # Error 0xe8000022: The service is invalid. AMDeviceStartService(device, CFSTR("com.apple.debugserver"), &gdbfd, NULL) Could not install build/ios/iphoneos/Runner.app on ...
 * when first running on a device
 * installs but won't connect with the debugger, can launch without debugging
+
+# Execution failed for task ':app:preDebugBuild'. > Android dependency 'com.android.support:support-fragment' has different version for the compile (26.1.0) and runtime (27.1.1) classpath. You should manually set the same version via DependencyResolution
+* running on Android emulator
+* https://stackoverflow.com/questions/44653261/android-dependency-has-different-version-for-the-compile-and-runtime 
