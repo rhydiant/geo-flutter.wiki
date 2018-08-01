@@ -11,3 +11,6 @@
 # Execution failed for task ':app:preDebugBuild'. > Android dependency 'com.android.support:support-fragment' has different version for the compile (26.1.0) and runtime (27.1.1) classpath. You should manually set the same version via DependencyResolution
 * running on Android emulator
 * https://stackoverflow.com/questions/44653261/android-dependency-has-different-version-for-the-compile-and-runtime 
+
+# Tabs without subtitles
+* https://github.com/flutter/flutter/issues/17099
