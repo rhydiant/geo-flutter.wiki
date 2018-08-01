@@ -17,3 +17,4 @@ _^ this pretty much covers it, the following are either notable callouts or miss
 ### Dart
 * [Dart pad](https://dartpad.dartlang.org/) - try out dart code online
 * [Dart style guide](https://www.dartlang.org/guides/language/effective-dart/style#prefer-using-lowercamelcase-for-constant-names) - dart convensions
+* [.gitignore](https://github.com/flutter/flutter/blob/master/.gitignore) - `.gitignore` for Dart/flutter projects
