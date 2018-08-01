@@ -2,8 +2,8 @@
 Get a list of available simualtors:
 
     $ xcrun simctl list | grep iPhone\ 8
-    iPad Retina (E03EC3BE-ADD6-44BB-8503-48856525FC4D) (Shutdown)
-    iPad Pro (12.9 inch) (BED9C636-01E3-425F-9074-503EC9C2F906) (Shutdown)
+    iPhone 8 (7DE38F7F-E661-4819-94CC-4E4888EE8DC4) (Shutdown)
+    iPhone 8 (11.2) (A85C1B33-DEF1-4617-88DC-DE79D2B340D0) (Shutdown)
     ...
 
 Choose a simulator and boot:
