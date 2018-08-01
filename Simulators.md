@@ -3,12 +3,11 @@ Get a list of available simualtors:
 
     $ xcrun simctl list | grep iPhone\ 8
     iPhone 8 (7DE38F7F-E661-4819-94CC-4E4888EE8DC4) (Shutdown)
-    iPhone 8 (11.2) (A85C1B33-DEF1-4617-88DC-DE79D2B340D0) (Shutdown)
     ...
 
 Choose a simulator and boot:
 
-    $ xcrun simctl boot DB1A362F-3501-41A5-888F-6AD472333046
+    $ xcrun simctl boot 7DE38F7F-E661-4819-94CC-4E4888EE8DC4
 
 Open the simulator app:
 
