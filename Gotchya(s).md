@@ -6,4 +6,4 @@
 
 # Error 0xe8000022: The service is invalid. AMDeviceStartService(device, CFSTR("com.apple.debugserver"), &gdbfd, NULL) Could not install build/ios/iphoneos/Runner.app on ...
 * when first running on a device
-* fix; `open Runner.xcworkspace` and manually select a valid "Team"
+* installs but won't connect with the debugger, can launch without debugging
