@@ -38,3 +38,4 @@
   * [ ] the level of iOS/Android knowledge required
   * [ ] the learning curve to pickup flutter.io fundamentals
   * [ ] development environment
+  * [ ] limitations
