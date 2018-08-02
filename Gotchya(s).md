@@ -21,3 +21,6 @@
 # The built-in library 'dart:ui' is not available on the stand-alone VM.
 * when running integration tests `flutter drive --target=test_driver/launcher.dart`
 * http://cogitas.net/write-integration-test-flutter/
+
+# No internet connection running Android emulator
+* probably due to my own machines network configuration, workaround is to specify the default DNS server when launching the emulator, e.g. `emulator -avd Pixel_API_26 -dns-server 8.8.8.8` 
