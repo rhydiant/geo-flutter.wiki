@@ -23,4 +23,4 @@ Launch an emulator:
 
     $ cd $(dirname $(which emulator)) && ./emulator -avd Pixel_API_26 -dns-server 8.8.8.8
 
-See [emulator command-line docs](https://developer.android.com/studio/run/emulator-commandline)
+**Note**:- `-dns-server 8.8.8.8` specifies the default DNS, you might be able to omit this depending on you machines network configuration. See [emulator command-line docs](https://developer.android.com/studio/run/emulator-commandline)
