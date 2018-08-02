@@ -20,3 +20,4 @@
 
 # The built-in library 'dart:ui' is not available on the stand-alone VM.
 * when running integration tests `flutter drive --target=test_driver/launcher.dart`
+* http://cogitas.net/write-integration-test-flutter/
