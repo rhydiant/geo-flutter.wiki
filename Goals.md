@@ -26,6 +26,7 @@
 * use production tooling;
   * [X] automated unit tests
   * [X] mock/stubs
+  * [ ] automated widget tests
   * [ ] automated UI tests
   * [ ] code coverage (low priority)
   * [ ] static code analysis (low priority)
