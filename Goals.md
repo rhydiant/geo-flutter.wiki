@@ -3,9 +3,9 @@
   * [X] location services (GPS)
   * [X] animation
   * [ ] sound and/or haptics
-  * [ ] touch/face id (low priority)
-  * [ ] keychain (low priority)
-  * [ ] notifications (low priority)
+  * [ ] touch/face id
+  * [ ] keychain
+  * [ ] notifications
   * [X] custom font, colors, splash and icon
   * [ ] offline storage
   * [ ] embedded web views
@@ -21,17 +21,17 @@
   * [ ] profile
 * consumes external service(s)
   * [X] some form of JSON API
-  * [ ] AWS resources (lower priority)
-  * [ ] firebase realtime database (lower priority)
+  * [ ] AWS resources
+  * [ ] firebase realtime database
 * use production tooling;
   * [X] automated unit tests
   * [X] mock/stubs
   * [X] automated widget tests
   * [ ] automated UI tests
-  * [ ] code coverage (low priority)
-  * [ ] static code analysis (low priority)
+  * [ ] code coverage
+  * [ ] static code analysis
   * [ ] CI support
-  * [ ] profiling tools (low priority)
+  * [ ] profiling tools
   * [ ] monitoring and analytics
   * [ ] design-time tools
 * get a feel for;
