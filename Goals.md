@@ -35,7 +35,7 @@
   * [ ] monitoring and analytics
   * [ ] design-time tools
 * get a feel for;
-  * [ ] the level of iOS/Android knowledge required
-  * [ ] the learning curve to pickup flutter.io fundamentals
-  * [ ] development environment
-  * [ ] limitations
+  * [X] the level of iOS/Android knowledge required
+  * [X] the learning curve to pickup flutter.io fundamentals
+  * [X] development environment
+  * [X] limitations
