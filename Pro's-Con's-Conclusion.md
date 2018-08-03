@@ -1,3 +1,16 @@
+# Benefits
+* your hitting x2 platforms not one (obviously)
+* get native UI performance with smooth animations
+* hot-reload accelerates the development cycle, avoiding lengthy app restarts
+* don't need to be an iOS/Android expert and can avoid a large number of platform specific concepts, e.g. Storyboards, View controllers, lifecycles (iOS) or Activities, Intents, Fragments (Android)
+* composing apps from pre-built widgets can result in rapid development
+* the (Material design) widgets are feature-rich, implementing common UX patterns you can  re-use (e.g. sticky/stretchy headers, hero animations)
+* the layout model and react paradigm should be familiar to web developers
+* Dart is easy enough to pickup, if your familiar with Swift/Kotlin or Javascript
+* Documentation is good and there’s lots of free resources available to up-skill
+* Google seem heavily invested in it (used internally/ battle tested)
+
+# Limitations
 ## UI Limitations
 Flutter renders its own UI, it doesn't use components provided by iOS/Android SDK's. A couple of limitations arise from this:
 * missing UI components, the most natable being [Maps](https://github.com/flutter/flutter/issues/73) and inline [Web views](https://github.com/flutter/flutter/issues/730)
