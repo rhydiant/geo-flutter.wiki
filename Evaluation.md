@@ -45,6 +45,14 @@ Plugins are key gap-fillers for native features that flutter can’t offer out o
   * spent ~ 2 days building the POC in this repository
 * Dart isn’t a particularly well known language, although coming from Swift, the learning curve wasn’t that bad and I would imagine the same for anyone coming from Java/Kotlin. The perception of using a proprietary language however may be off-putting to developers
 
+## Tooling Limitations
+* it’s all code, there’s no official visual tools to help you construct UI’s
+  ** hot reload helps, but your testing against a specific device vs being able to switch between devices at design time, as you can with Storyboards (iOS)
+* tooling can be a bit buggy, e.g.
+  * hot reloading doesn’t always work
+  * sometimes you need to stop, delete the app then re-run, to ensure clean state
+  * `flutter clean` is your friend
+
 ## OS Support Limitations
 * iOS 8 and above
 * Android 4.1 and above
