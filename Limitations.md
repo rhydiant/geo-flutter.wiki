@@ -10,3 +10,26 @@ Flutter renders its own UI, it doesn't use components provided by iOS/Android SD
   * e.g. when Safe areas were introduced in iOS
 * we can’t use the vast array of open source Swift/Java UI components, within the flutter canvas
 
+## Cross-platform Limitations
+Sometimes you need to dig into platform specifics, you will need some level of understanding and experience with both iOS and Android development, for example;
+* set a splash screen and app icon
+* using iOS simulators and Android emulators (installing, launching, configuring, etc.)
+*  debug build issues
+* deploy to app stores
+* build your own plugins
+
+## Plugin Limitations
+Plugins are key gap-fillers for native features that flutter can’t offer out of the box, which makes the following limitations worth considering;
+* plugins often don’t expose the full native API, e.g. you can use a WebView but only some of its API is exposed
+* plugins are written by 3rd parties, as with any open source dependency, the quality varies, risk is higher vs depending directly on Apple/Android API
+* depending on 3rd party to keep plugins up to date or fork them yourself
+
+## Adoption Limitiations
+* initial learning curve can be steep, as you need to learn a whole bunch of widgets (classes) and their attributes
+* understanding which widget to use takes a lot of trial and error
+* Dart isn’t a particularly well known language, although coming from Swift, the learning curve wasn’t that bad and I would imagine the same for anyone coming from Java/Kotlin. The perception of using a proprietary language however may be off-putting to developers
+
+## OS Support Limitations
+* iOS 8 and above
+* Android 4.1 and above
+* widgets are responsive to layout changes, but Tablets are not officially supported
