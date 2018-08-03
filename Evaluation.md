@@ -6,7 +6,7 @@
 * composing apps from pre-built widgets can result in rapid development
 * the (Material design) widgets are feature-rich, implementing common UX patterns you can  re-use (e.g. sticky/stretchy headers, hero animations)
 * the layout model and react paradigm should be familiar to web developers
-* Dart is easy enough to pickup, if your familiar with Swift/Kotlin or Javascript
+* Dart is easy enough to pickup, if your familiar with Swift/Kotlin or Java
 * Documentation is good and there’s lots of free resources available to up-skill
 * Google seem heavily invested in it (used internally/ battle tested)
 
@@ -27,19 +27,22 @@ Flutter renders its own UI, it doesn't use components provided by iOS/Android SD
 Sometimes you need to dig into platform specifics, you will need some level of understanding and experience with both iOS and Android development, for example;
 * set a splash screen and app icon
 * using iOS simulators and Android emulators (installing, launching, configuring, etc.)
-*  debug build issues
+* debug build issues
 * deploy to app stores
 * build your own plugins
 
 ## Plugin Limitations
-Plugins are key gap-fillers for native features that flutter can’t offer out of the box, which makes the following limitations worth considering;
-* plugins often don’t expose the full native API, e.g. you can use a WebView but only some of its API is exposed
-* plugins are written by 3rd parties, as with any open source dependency, the quality varies, risk is higher vs depending directly on Apple/Android API
+Plugins are key gap-fillers for native features that flutter can’t offer out of the box;
+* plugins are written by 3rd parties, as with any open source dependency, the quality varies, risk is higher vs depending directly on Apple/Android SDK
+* plugins often don’t expose the full native API, e.g. you can use a WebView but only some of its API
 * depending on 3rd party to keep plugins up to date or fork them yourself
 
 ## Adoption Limitiations
 * initial learning curve can be steep, as you need to learn a whole bunch of widgets (classes) and their attributes
 * understanding which widget to use takes a lot of trial and error
+  * I spent ~1 day getting familiar with the core concepts
+  * took about ~2 days before I felt comfortable putting together a basic app
+  * spent ~ 2 days building the POC in this repository
 * Dart isn’t a particularly well known language, although coming from Swift, the learning curve wasn’t that bad and I would imagine the same for anyone coming from Java/Kotlin. The perception of using a proprietary language however may be off-putting to developers
 
 ## OS Support Limitations
