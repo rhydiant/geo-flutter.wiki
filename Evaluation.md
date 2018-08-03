@@ -13,7 +13,7 @@
 # Limitations
 ## UI Limitations
 Flutter renders its own UI, it doesn't use components provided by iOS/Android SDK's. A couple of limitations arise from this:
-* missing UI components, the most natable being [Maps](https://github.com/flutter/flutter/issues/73) and inline [Web views](https://github.com/flutter/flutter/issues/730)
+* missing UI components, the most notable being [Maps](https://github.com/flutter/flutter/issues/73) and inline [Web views](https://github.com/flutter/flutter/issues/730)
   * we can use plugins to open native maps/ web views, but these are presented in a separate view controller (iOS)/ activity (Android), which may not align with your design requirements
 * limited number of Cupertino widgets
   * probably as expected, the Material design components are far more mature that their iOS counterparts
@@ -33,14 +33,14 @@ Sometimes you need to dig into platform specifics, you will need some level of u
 
 ## Plugin Limitations
 Plugins are key gap-fillers for native features that flutter can’t offer out of the box;
-* plugins are written by 3rd parties, as with any open source dependency, the quality varies, risk is higher vs depending directly on Apple/Android SDK
+* most plugins are written by 3rd parties, as with any open source dependency, the quality varies, risk is higher vs depending directly on Apple/Android SDK
 * plugins often don’t expose the full native API, e.g. you can use a WebView but only some of its API
 * depending on 3rd party to keep plugins up to date or fork them yourself
 
 ## Adoption Limitiations
-* initial learning curve can be steep, as you need to learn a whole bunch of widgets (classes) and their attributes
-* understanding which widget to use takes a lot of trial and error
+* initially I though learning curve would be pretty steep, as you need to learn a whole bunch of widgets (classes) and their attributes, however;  
   * I spent ~1 day getting familiar with the core concepts
+     * understanding which widget to use takes a fair bit of trial and error
   * took about ~2 days before I felt comfortable putting together a basic app
   * spent ~ 2 days building the POC in this repository
 * Dart isn’t a particularly well known language, although coming from Swift, the learning curve wasn’t that bad and I would imagine the same for anyone coming from Java/Kotlin. The perception of using a proprietary language however may be off-putting to developers
