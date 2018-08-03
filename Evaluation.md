@@ -1,6 +1,6 @@
 # Benefits
 * your hitting x2 platforms not one (obviously)
-* get native UI performance with smooth animations
+* native UI performance with smooth animations
 * hot-reload accelerates the development cycle, avoiding lengthy app restarts
 * don't need to be an iOS/Android expert and can avoid a large number of platform specific concepts, e.g. Storyboards, View controllers, lifecycles (iOS) or Activities, Intents, Fragments (Android)
 * composing apps from pre-built widgets can result in rapid development
